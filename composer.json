@@ -1,6 +1,6 @@
 {
     "name": "gggeek/ezdbintegrity",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "description": "Allows checking integrity of data in the database",
     "license": "GPL-2.0-or-later",
     "homepage": "http://projects.ez.no/ezdbintegrity",
@@ -13,6 +13,7 @@
     },
     "_comment::travis": "the following section is needed to insure that eZPublish 5 can be built using the custom euts directory structure where it is not in the root folder",
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-dir": "vendor/ezsystems/ezpublish-legacy"
     },
     "repositories": [

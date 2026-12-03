@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>eZ DB Integrity extension</name>
-        <version>0.28.0</version>
+        <version>0.28.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) 2014-2023 Gaetano Giunta</copyright>
         <license>GNU General Public License v2.0</license>
     </metadata>

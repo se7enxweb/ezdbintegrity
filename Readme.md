@@ -133,3 +133,5 @@ You can even keep multiple test stacks available in parallel, by using different
 
 [![Build Status](https://github.com/gggeek/ezdbintegrity/actions/workflows/ci.yml/badge.svg)](https://github.com/gggeek/ezdbintegrity/actions/workflows/ci.yml)
 [![Code Coverage](https://codecov.io/gh/gggeek/ezdbintegrity/branch/main/graph/badge.svg)](https://codecov.io/gh/gggeek/ezdbintegrity/tree/main)
+
+**Official status:** Officially Approved for Exponential 6.
