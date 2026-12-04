@@ -1,7 +1,7 @@
 {
-    "name": "gggeek/ezdbintegrity",
+    "name": "se7enxweb/ezdbintegrity",
     "type": "exponential-extension",
-    "description": "Allows checking integrity of data in the database",
+    "description": "Checks the integrity of the data in an Exponential database and storage.",
     "license": "GPL-2.0-or-later",
     "homepage": "http://projects.ez.no/ezdbintegrity",
     "require": {
